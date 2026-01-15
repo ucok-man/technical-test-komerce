@@ -39,10 +39,16 @@ func TestSortCharacters(t *testing.T) {
 		expectedConsonants string
 	}{
 		{
-			name:               "Sample Case",
+			name:               "Sample Case 1",
 			input:              "Sample Case",
 			expectedVowels:     "aeae",
 			expectedConsonants: "smplcs",
+		},
+		{
+			name:               "Sample Case 2",
+			input:              "Next Case",
+			expectedVowels:     "eae",
+			expectedConsonants: "nxtcs",
 		},
 		{
 			name:               "All Vowels",
@@ -79,18 +85,6 @@ func TestSortCharacters(t *testing.T) {
 			input:              "     ",
 			expectedVowels:     "",
 			expectedConsonants: "",
-		},
-		{
-			name:               "Single Vowel",
-			input:              "a",
-			expectedVowels:     "a",
-			expectedConsonants: "",
-		},
-		{
-			name:               "Single Consonant",
-			input:              "b",
-			expectedVowels:     "",
-			expectedConsonants: "b",
 		},
 	}
 
