@@ -1,11 +1,11 @@
 package main
 
 import (
-	"bufio"
 	"fmt"
-	"os"
 	"strings"
 	"unicode"
+
+	"github.com/ucok-man/test-komerce/internal/prompt"
 )
 
 func isVowel(c rune) bool {
@@ -39,11 +39,7 @@ func sortCharacters(s string) (string, string) {
 }
 
 func main() {
-	reader := bufio.NewReader(os.Stdin)
-
-	fmt.Print("Input one line of words: ")
-	input, _ := reader.ReadString('\n')
-	input = strings.TrimSpace(input)
+	input := prompt.Ask("Input one line of words: ")
 
 	vowels, consonants := sortCharacters(input)
 
