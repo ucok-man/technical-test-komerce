@@ -36,7 +36,7 @@ func calculateMinBuses(familyCount int, members []int) (int, error) {
 
 		default:
 			// because rule: Each minibus can carry a maximum of 4 passengers.
-			// rule: Each family must ride in the same bus. (assume each member no more than 4)
+			// rule: Each family must ride in the same bus. (assume each member in family no more than 4)
 			if members[right] > 4 {
 				return 0, ErrOverflowMemberSize
 			} else {
